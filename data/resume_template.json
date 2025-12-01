@@ -1,0 +1,93 @@
+{
+  "name": "John Doe",
+  "email": "john.doe@example.com",
+  "phone": "(555) 123-4567",
+  "location": "San Francisco, CA",
+  "linkedin": "https://linkedin.com/in/johndoe",
+  "github": "https://github.com/johndoe",
+  
+  "summary": "Results-driven Data Engineer with 5+ years of experience building scalable data pipelines and infrastructure. Expert in Python, SQL, and cloud technologies (AWS, GCP). Proven track record of optimizing data processing workflows and reducing costs by 40%.",
+  
+  "skills": [
+    "Python",
+    "SQL",
+    "Apache Spark",
+    "Apache Airflow",
+    "AWS (S3, EMR, Redshift, Lambda)",
+    "Google Cloud Platform (BigQuery, Dataflow)",
+    "Docker",
+    "Kubernetes",
+    "ETL/ELT Pipelines",
+    "Data Modeling",
+    "PostgreSQL",
+    "MongoDB",
+    "Kafka",
+    "Terraform",
+    "dbt (data build tool)",
+    "Snowflake",
+    "Machine Learning",
+    "Data Warehousing"
+  ],
+  
+  "experience": [
+    {
+      "title": "Senior Data Engineer",
+      "company": "Tech Innovations Inc.",
+      "location": "San Francisco, CA",
+      "duration": "2021 - Present",
+      "achievements": [
+        "Designed and implemented scalable data pipelines processing 500GB+ daily using Apache Spark and Airflow",
+        "Reduced data processing costs by 40% through optimization and migration to serverless architecture",
+        "Led team of 3 engineers in building real-time data streaming platform using Kafka and AWS Lambda",
+        "Implemented data quality framework reducing data incidents by 60%"
+      ]
+    },
+    {
+      "title": "Data Engineer",
+      "company": "DataSoft Solutions",
+      "location": "San Francisco, CA",
+      "duration": "2019 - 2021",
+      "achievements": [
+        "Built ETL pipelines integrating 15+ data sources into centralized data warehouse",
+        "Migrated legacy on-premise infrastructure to AWS, improving reliability by 99.9%",
+        "Developed Python libraries for data transformation used across organization",
+        "Collaborated with data scientists to productionize machine learning models"
+      ]
+    },
+    {
+      "title": "Junior Data Engineer",
+      "company": "Analytics Pro",
+      "location": "San Jose, CA",
+      "duration": "2018 - 2019",
+      "achievements": [
+        "Maintained and optimized SQL queries for business intelligence reports",
+        "Automated manual data processes saving 20 hours per week",
+        "Contributed to data warehouse design and documentation"
+      ]
+    }
+  ],
+  
+  "education": [
+    {
+      "degree": "Bachelor of Science in Computer Science",
+      "school": "University of California, Berkeley",
+      "location": "Berkeley, CA",
+      "graduation_year": "2018",
+      "gpa": "3.7"
+    }
+  ],
+  
+  "certifications": [
+    "AWS Certified Solutions Architect - Associate",
+    "Google Cloud Professional Data Engineer",
+    "Databricks Certified Associate Developer for Apache Spark"
+  ],
+  
+  "projects": [
+    {
+      "name": "Open Source Data Pipeline Framework",
+      "description": "Created Python framework for building modular ETL pipelines with 500+ GitHub stars",
+      "technologies": ["Python", "Docker", "PostgreSQL"]
+    }
+  ]
+}
